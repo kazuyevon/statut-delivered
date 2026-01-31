@@ -1,0 +1,23 @@
+# Fichiers de configuration (contient des identifiants sensibles)
+config.data
+
+# Fichiers de logs et sorties générées
+orders_bug.csv
+
+# Données temporaires ou caches
+ids.csv
+
+# Environnements virtuels
+.venv/
+env/
+venv/
+ENV/
+
+# Caches Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Système (Linux/Mac)
+.DS_Store
+.directory
